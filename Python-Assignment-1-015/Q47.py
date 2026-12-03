@@ -1,0 +1,6 @@
+print(list("abc"))
+print(list((1, 2, 3)))
+print(tuple([1, 2, 3]))
+print(tuple("xyz"))
+print(dict(a=1, b=2))
+print(dict([("x", 10), ("y", 20)]))
